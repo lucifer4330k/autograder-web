@@ -422,6 +422,7 @@ function getSelectChoicesHTML(choices, defaultValue) {
 }
 
 export {
+    isStandardType,
     INPUT_TYPE_BOOL,
     INPUT_TYPE_CHECKBOX,
     INPUT_TYPE_EMAIL,
